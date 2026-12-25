@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore the Gallery – CodeAlpha</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts for elegant typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">CodeAlpha<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== MAIN HEADER ========== -->
+  <header class="hero">
+    <h1>Explore the Gallery</h1>
+    <p class="subtitle">A curated collection of breathtaking moments — from nature's quiet corners to architectural wonders.</p>
+  </header>
+
+  <!-- ========== CATEGORY FILTERS ========== -->
+  <section class="filters-section">
+    <div class="filter-buttons" id="filterButtons">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="nature">Nature</button>
+      <button class="filter-btn" data-category="travel">Travel</button>
+      <button class="filter-btn" data-category="animals">Animals</button>
+      <button class="filter-btn" data-category="architecture">Architecture</button>
+    </div>
+  </section>
+
+  <!-- ========== IMAGE GRID ========== -->
+  <main class="gallery-container">
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Images are dynamically injected by JavaScript -->
+    </div>
+  </main>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImage" src="" alt="">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <p>&copy; 2025 CodeAlpha Internship – Image Gallery Task. Crafted with passion.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
